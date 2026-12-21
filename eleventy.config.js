@@ -109,9 +109,7 @@ export default function (eleventyConfig) {
     dir: {
       input: "src",
       output: "_site",
-      includes: "_includes",
       layouts: "_layouts",
-      data: "_data",
     },
     templateFormats: ["liquid", "md", "html", "11ty.js"],
     markdownTemplateEngine: "liquid",

@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "eleventy",
-    "dev": "eleventy --serve",
+    "dev": "eleventy --serve --port=8080",
     "clean": "rm -rf _site"
   },
   "dependencies": {
